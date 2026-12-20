@@ -1,4 +1,4 @@
-Year 12 student and quantitative finance researcher. Systems engineering and digital forensics.
+Year 12 student and quantitative finance and ML researcher. Systems engineering and digital forensics.
 
 ---
 
