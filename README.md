@@ -21,8 +21,3 @@ Year 12 student and quantitative finance and ML researcher. Systems engineering 
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=dschauhan08&theme=react-dark&bg_color=0d1117&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=dschauhan08&theme=react-light&bg_color=ffffff&hide_border=true">
-  <img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=dschauhan08&theme=react-dark&bg_color=0d1117&hide_border=true" width="100%">
-</picture>
